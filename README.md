@@ -16,6 +16,8 @@ Standard_quadtree_correction-Copy2.ipynb          standard quadtree, min size 25
 Aspect-constrained_quadtree_correction-Copy2.ipynb aspect-constrained quadtree, 256 px
 Aspect-constrained_Bottom-up_correction-Copy2.ipynb aspect-constrained bottom-up
 Spatial_error_structure.ipynb semivariograms of the six residual fields
+docs/data_acquisition_and_processing.md  data sources, vertical datum, unstable mask, parameters
+docs/数据获取与处理说明.md               the same note in Chinese
 ```
 
 ## Environment
