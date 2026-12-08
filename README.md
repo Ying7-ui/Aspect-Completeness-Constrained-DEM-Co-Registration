@@ -1,8 +1,7 @@
 # Reproducible material: partitioned DEM co-registration (central Tianshan)
 
 Code and data for the co-registration experiments of the manuscript, restricted to the
-central Tianshan pair (Copernicus GLO-30 as reference, AW3D30 as secondary DEM). The
-Alps and YX pairs follow the same directory layout and the same code.
+central Tianshan pair (Copernicus GLO-30 as reference, AW3D30 as secondary DEM).
 
 ## Contents
 
