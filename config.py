@@ -1,9 +1,10 @@
 # config.py
 from pathlib import Path
 
-DATA_ROOT = Path("/home/gww/Paper_X5/Comment7")
+DATA_ROOT = Path(__file__).resolve().parent
 ELL_DEM   = DATA_ROOT / "ell_dem"
-Funtions_DIR    = DATA_ROOT / "funtions"
+FUNCTIONS_DIR   = DATA_ROOT / "functions"
+Funtions_DIR    = FUNCTIONS_DIR          # 向后兼容旧变量名
 PNG_Global_correction_DIR  = DATA_ROOT / "PNG/Global_correction"
 # PNG_Standard_quadtree_correction_DIR  = DATA_ROOT / "PNG/Standard_quadtree_correction"
 # PNG_Aspect_constrained_quadtree_correction_DIR = DATA_ROOT / "PNG/Aspect-constrained_quadtree_correction"
